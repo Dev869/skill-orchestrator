@@ -1,0 +1,13 @@
+# Eval/test artifacts — regenerated per iteration, not part of the distributed skill
+skill-orchestrator-workspace/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+*.log
+
+# Plugin-generated local cache
+.impeccable/

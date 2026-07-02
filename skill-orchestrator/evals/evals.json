@@ -1,0 +1,33 @@
+{
+  "skill_name": "skill-orchestrator",
+  "evals": [
+    {
+      "id": 0,
+      "name": "saas-launch-package",
+      "prompt": "I'm about to launch StatusPing, a small SaaS that monitors website uptime for indie developers ($9/mo). Do a brief competitive scan of the uptime-monitoring market (a handful of web searches is plenty \u2014 don't go deep), then put together a lean marketing plan based on what you find, and write the 4-email onboarding sequence for new signups. I want one coherent launch document I can read top to bottom \u2014 save it as launch-package.md.",
+      "expected_output": "A single launch-package.md that reads as one document: competitive scan findings feeding a marketing plan whose positioning is visibly carried into the onboarding email copy. One voice, consistent formatting, product name consistent throughout. Should exercise research, marketing-plan, and emails skills in dependency order.",
+      "files": [],
+      "assertions": [
+        "Single integrated deliverable: launch-package.md exists in outputs/ and contains all three components (competitive scan, marketing plan, onboarding emails) in one document, not split across separate files",
+        "All requested components present: a competitive-scan section naming real competitors, a marketing plan, and exactly 4 onboarding emails",
+        "Research grounds the plan: the marketing plan's positioning explicitly builds on at least 2 competitors or findings from the scan section",
+        "Context carried into emails: the email copy visibly sells the specific positioning/differentiator chosen in the marketing plan, rather than generic onboarding copy",
+        "No seams: 'StatusPing' spelled consistently throughout, one heading hierarchy, uniform voice \u2014 no per-section boilerplate intros or abrupt style shifts that reveal different authors"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "ios-compliance-package",
+      "prompt": "My iOS journaling app MoodLog collects mood ratings and free-text journal entries, syncs them via iCloud, and charges a $2.99/month auto-renewing subscription. Draft the privacy policy for it, then work out what App Store review and legal gaps remain (privacy nutrition labels, account deletion requirements, subscription compliance), and give me a single submission-readiness document with the privacy policy included \u2014 save it as moodlog-compliance.md.",
+      "expected_output": "A single moodlog-compliance.md containing the privacy policy plus a submission-readiness assessment, where the data types named in the policy (mood ratings, journal text, iCloud sync, subscription) are exactly the data types the nutrition-label and review-gap sections address. Should exercise legal and Apple app-review/legal skills, sequenced so the policy's decisions feed the readiness check.",
+      "files": [],
+      "assertions": [
+        "Single integrated deliverable: moodlog-compliance.md exists in outputs/ and contains both the privacy policy and the submission-readiness assessment in one document",
+        "All requested components present: privacy policy, privacy nutrition-label guidance, account deletion requirements, and auto-renewing subscription compliance are each addressed",
+        "Data types consistent across sections: the data types the policy declares (mood ratings, journal text, iCloud sync, subscription/payment) are the same set the nutrition-label and gap sections analyze \u2014 no data type appears in one section but is missing from the other",
+        "Actionable readiness: the gap/readiness section lists concrete remaining actions or checks specific to MoodLog's setup, not generic App Store advice",
+        "No seams: 'MoodLog' spelled consistently, one heading hierarchy, uniform voice \u2014 the policy and readiness sections read as one author's document"
+      ]
+    }
+  ]
+}
